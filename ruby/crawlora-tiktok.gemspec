@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-tiktok"
   spec.version = Crawlora::Tiktok::VERSION
   spec.summary = "TikTok API client for Crawlora (90 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted TikTok API. Covers video, user, and hashtag search; profiles and posts; comments; trends; Creative Center; and Top Ads data across 90 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted TikTok API. Access video, user, and hashtag search; profiles and posts; comments; trends; Creative Center; and Top Ads data. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
