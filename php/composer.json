@@ -1,6 +1,6 @@
 {
   "name": "crawlora/tiktok",
-  "description": "Crawlora TikTok API client with 90 endpoints for video, user, and hashtag search; profiles and posts; comments; trends; Creative Center; and Top Ads data",
+  "description": "PHP client for Crawlora's hosted TikTok API. Access video, user, and hashtag search; profiles and posts; comments; trends; Creative Center; and Top Ads data.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -43,6 +43,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-tiktok",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-tiktok/blob/main/php/README.md"
   }
 }

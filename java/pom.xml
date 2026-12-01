@@ -8,7 +8,7 @@
   <version>0.5.0</version>
   <packaging>jar</packaging>
   <name>Crawlora TikTok Java Client</name>
-  <description>Java client for Crawlora's hosted TikTok API, with video, user, and hashtag search; profiles and posts; comments; trends; Creative Center; and Top Ads data. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted TikTok API. Access video, user, and hashtag search; profiles and posts; comments; trends; Creative Center; and Top Ads data. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=tiktok-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=tiktok-java-organization-homepage</organizationUrl></developer></developers>

@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted TikTok API.
 It exposes 90 API endpoints for video, user, and hashtag search; profiles and posts; comments; trends; Creative Center; and Top Ads data through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-javascript-homepage). It does not run a browser or scrape TikTok locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by TikTok or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=tiktok-javascript-pricing)
+
 ## Install
 
 ```sh
